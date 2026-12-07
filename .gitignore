@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+.netlify
+*.local
+*.zip
+*.pdf
+.env
+.env.*
+.vscode
+.DS_Store
+
